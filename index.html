@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172b23">
+<meta name="description" content="Sreela and Arijeet — our wedding celebrations are coming soon.">
+<title>Sreela &amp; Arijeet — Coming soon</title>
+<link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:WeddingSerif;src:url('assets/serif.ttf') format('truetype');font-display:swap}
+@font-face{font-family:WeddingSans;src:url('assets/sans.ttf') format('truetype');font-display:swap}
+@font-face{font-family:Bengali;src:url('assets/bengali.ttf') format('truetype');font-display:swap}
+:root{color-scheme:light;--green:#244737;--dark:#172b23;--gold:#c5a15b;--cream:#fcf8ef;--muted:#615c4e;--maroon:#79212c}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}body{background:var(--dark);font:18px/1.55 WeddingSans,Arial,sans-serif;color:var(--green)}
+.page{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden}
+.art{position:relative;min-height:100%;isolation:isolate;display:grid;place-items:center;padding:50px;overflow:hidden;background:#172b23}
+.art:before{content:"";position:absolute;z-index:2;inset:20px;border:1px solid #e5cb858f;pointer-events:none}
+.art:after{content:"";position:absolute;z-index:2;inset:27px;border:1px solid #e5cb853b;pointer-events:none}
+.art img{width:100%;height:100%;object-fit:cover;object-position:48% center;position:absolute;inset:0;animation:art-in 2.5s cubic-bezier(.23,.79,.22,1) both}
+.art-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,43,35,.12),transparent 35%,rgba(23,43,35,.16) 65%,rgba(23,43,35,.58));z-index:1}
+.panel{position:relative;min-height:100%;display:grid;place-items:center;text-align:center;padding:70px clamp(30px,5.5vw,85px);background:radial-gradient(ellipse at 50% 23%,#fffcf5 0%,#f8efde 65%,#f2e6d0 100%)}
+.panel:before,.panel:after{content:"";position:absolute;inset:20px;border:1px solid #b3995d77;pointer-events:none}
+.panel:after{inset:27px;border-color:#b3995d30}
+.content{width:min(100%,560px);position:relative;z-index:1;animation:arrive 1.1s .2s both}
+.mark{display:block;width:clamp(100px,12vw,150px);margin:0 auto 22px}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font:500 12px/1.6 WeddingSans,Arial,sans-serif;color:#806135;margin:0 0 15px}
+h1{font:400 clamp(46px,5.6vw,83px)/1.08 WeddingSerif,Georgia,serif;letter-spacing:-.055em;margin:0 0 19px}
+h1 span{display:block}
+h1 .amp{font-size:.55em;line-height:1.15;color:#a1793c;font-style:italic}
+.invocation{font:400 16px/1.75 Bengali,serif;margin:0 0 21px;color:#745828}
+.rule{display:flex;align-items:center;justify-content:center;gap:10px;color:#b39354;margin:0 auto 23px;width:min(100%,200px)}
+.rule:before,.rule:after{content:"";height:1px;flex:1;background:linear-gradient(to right,transparent,#b39354)}
+.rule:after{transform:rotate(180deg)}
+.rule i{width:7px;height:7px;border:1px solid #b39354;transform:rotate(45deg)}
+h2{font:400 clamp(25px,2.75vw,39px)/1.15 WeddingSerif,Georgia,serif;letter-spacing:-.025em;margin:0 0 13px;color:var(--maroon)}
+.note{font-size:clamp(16px,1.35vw,19px);color:#565044;max-width:420px;margin:0 auto 14px}
+.bengali{font:400 clamp(15px,1.35vw,18px)/1.7 Bengali,serif;color:#62533f;margin:0 auto;max-width:430px}
+@keyframes art-in{from{transform:scale(1.07);opacity:.45}to{transform:scale(1);opacity:1}}
+@keyframes arrive{from{transform:translateY(16px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(max-width:760px){.page{grid-template-columns:1fr;grid-template-rows:clamp(240px,34svh,390px) 1fr}.art{min-height:0}.art:before,.panel:before{inset:11px}.art:after,.panel:after{inset:17px}.art img{object-position:center 46%}.panel{padding:39px 30px 48px}.mark{width:95px;margin-bottom:12px}.invocation{margin-bottom:15px;font-size:15px}.eyebrow{font-size:11px;margin-bottom:11px}h1{font-size:clamp(42px,9vw,65px);margin-bottom:13px}h1 span{display:inline}h1 .amp{display:inline;font-size:.62em;white-space:nowrap}.rule{margin-bottom:18px}h2{font-size:28px}.note{margin-bottom:12px}.bengali{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="art" aria-hidden="true"><img src="assets/mansion.webp" alt=""><div class="art-shade"></div></div>
+  <section class="panel">
+    <div class="content">
+      <img class="mark" src="assets/monogram.svg" alt="SA wedding monogram">
+      <p class="invocation" lang="bn">॥ শ্রী শ্রী প্রজাপতয়ে নমঃ ॥</p>
+      <p class="eyebrow">Our wedding · Coming soon</p>
+      <h1><span>Sreela</span> <span class="amp">&amp;</span> <span>Arijeet</span></h1>
+      <div class="rule" aria-hidden="true"><i></i></div>
+      <h2>Something beautiful is in the making.</h2>
+      <p class="note">We're lovingly preparing our wedding website and look forward to sharing our celebrations with you soon.</p>
+      <p class="bengali" lang="bn">আমাদের বিবাহের ওয়েবসাইটটি ভালোবাসা দিয়ে সাজানো হচ্ছে। খুব শীঘ্রই দেখা হবে।</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
